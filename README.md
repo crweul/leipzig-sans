@@ -8,6 +8,7 @@ A humanist sans serif forked from **Open Sans 3.003**, with:
 - a long s, **ſ**, with the flag of f, so that f, ſ and ß are one family
 - a joined **Ĳ** and **ĳ** for Dutch and Flemish
 - **Bulgarian** letterforms, next to the Serbian and Macedonian ones Open Sans has
+- **kerning**, as Open Sans's authors drew it but left out of their released fonts
 
 Everything else is Open Sans, unchanged: every other glyph, the metrics, the features and the hinting. Leipzig Sans is a
 variable font with weights from 300 to 800 and widths from 75 to 100, upright and italic, and also comes as 20 static
